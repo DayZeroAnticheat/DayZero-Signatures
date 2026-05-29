@@ -1,12 +1,12 @@
 # DayZero Signatures
 
-The open, community‑driven cheat signature database for the [DayZero Anti‑Cheat Toolkit](https://github.com/DayZeroAC).
+The open, community‑driven cheat signature database for the [DayZero Anti‑Cheat](https://github.com/DayZeroAnticheat).
 
 This repository holds the fingerprints of known cheat files, window titles, and process names, contributed by gamers and reverse engineers worldwide.
 
 ## How to Contribute a Signature
 
-1. **Use the [DayZero HashCollector](https://github.com/DayZeroAC/DayZero-HashCollector)** to generate a SHA‑256 hash of a cheat file.
+1. **Use the [DayZero HashCollector](https://github.com/DayZeroAnticheat/DayZero-HashCollector)** to generate a SHA‑256 hash of a cheat file.
 2. Click **"Copy Hash"** and you’ll get something like:
    ```json
    {
